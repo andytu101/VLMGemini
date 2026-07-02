@@ -1,0 +1,11 @@
+episode,score,task
+0,0.25,pick up the orange and put it in the trash
+1,0.0,pick up the lime and put it in the trash
+2,0.25,pick up the watermelon and put it in the trash
+3,0.25,pick up the grape and put it in the trash
+4,1.0,pick up the apple and put it on the pan
+5,1.0,pick up the pear and put it on the pan
+6,0.25,pick up the mango and put it on the pan
+7,0.25,pick up the apple and put it on the basket
+8,0.25,pick up the pear and put it on the basket
+9,0.5,pick up the mango and put it on the basket
